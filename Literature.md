@@ -1,1 +1,5 @@
 ## Literature
+
+[Illustrated C# - 2010](https://www.dropbox.com/s/nv9idr5infypbwa/Illustrated%20C%23.pdf?dl=0)   
+[C# Unleashed - Bart De Smet, 2010](https://dl.dropboxusercontent.com/u/16372815/techbooks/C%23/Bart%20De%20Smet%20-%20C%23%204.0%20Unleashed%20-%202010.pdf)    
+[The C# Programming Language - Anders Hejlsberg, Mads Torgersen, Scott Wiltamuth, 2010](https://dl.dropboxusercontent.com/u/16372815/techbooks/C%23/Anders%20Hejlsberg%2C%20Mads%20Torgersen%2C%20Scott%20Wiltamuth%2C%20Peter%20Golde%20-%20The%20C%23%20Programming%20Language%2C%204th%20Edition%20-%202010.pdf)
