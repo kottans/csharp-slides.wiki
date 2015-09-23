@@ -7,3 +7,4 @@
 * [Pro Asynchronous Programming with .NET, 2013](https://dl.dropboxusercontent.com/u/10132817/Kottans%20books/Pro_Asynchronous_Programming_with_NET__2013.pdf)
 * [C# 5.0 in a Nutshell](http://www.amazon.com/5-0-Nutshell-The-Definitive-Reference/dp/1449320104)
 * [Programming C# 5.0](http://shop.oreilly.com/product/0636920024064.do)
+* [CLR via C# (Advanced)](http://www.amazon.com/CLR-via-Edition-Developer-Reference/dp/0735667454)
