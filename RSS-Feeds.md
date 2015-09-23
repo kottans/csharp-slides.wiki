@@ -5,3 +5,4 @@
 * [Sergey Teplyakov's blog](http://sergeyteplyakov.blogspot.com/)
 * [Scott Hanselman's blog](http://www.hanselman.com/blog/)
 * [.NET Blog] (http://blogs.msdn.com/b/dotnet/)
+* [Stephen Cleary's blog](http://blog.stephencleary.com/)
