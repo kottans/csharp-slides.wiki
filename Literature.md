@@ -5,3 +5,4 @@
 * [The C# Programming Language - Anders Hejlsberg, Mads Torgersen, Scott Wiltamuth, 2010](https://dl.dropboxusercontent.com/u/16372815/techbooks/C%23/Anders%20Hejlsberg%2C%20Mads%20Torgersen%2C%20Scott%20Wiltamuth%2C%20Peter%20Golde%20-%20The%20C%23%20Programming%20Language%2C%204th%20Edition%20-%202010.pdf)
 * [Threading in C# - Joseph Albahari, 2011](http://www.albahari.info/threading/threading.pdf)
 * [Pro Asynchronous Programming with .NET, 2013](https://dl.dropboxusercontent.com/u/10132817/Kottans%20books/Pro_Asynchronous_Programming_with_NET__2013.pdf)
+* [C# 5.0 in a Nutshell](http://www.amazon.com/5-0-Nutshell-The-Definitive-Reference/dp/1449320104)
