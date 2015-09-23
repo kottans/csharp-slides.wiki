@@ -1,1 +1,7 @@
 * [Habrahabr .NET](http://habrahabr.ru/hub/net/)
+* [.NET Web Development And Tools Blog](http://blogs.msdn.com/b/webdev/)
+* [Andrey on .NET](http://andrey.moveax.ru/)
+* [Mark Seemann's blog](http://blog.ploeh.dk/)
+* [Sergey Teplyakov's blog](http://sergeyteplyakov.blogspot.com/)
+* [Scott Hanselman's blog](http://www.hanselman.com/blog/)
+* [.NET Blog] (http://blogs.msdn.com/b/dotnet/)
