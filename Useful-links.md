@@ -1,3 +1,3 @@
 ## Useful links
 
-[https://git-scm.com/doc](Git reference)
+[Git reference](https://git-scm.com/doc)
