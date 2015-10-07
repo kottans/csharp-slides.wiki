@@ -8,3 +8,4 @@
 * [C# 5.0 in a Nutshell](http://www.amazon.com/5-0-Nutshell-The-Definitive-Reference/dp/1449320104)
 * [Programming C# 5.0](http://shop.oreilly.com/product/0636920024064.do)
 * [CLR via C# (Advanced)](http://www.amazon.com/CLR-via-Edition-Developer-Reference/dp/0735667454)
+* [C# in depth](https://www.manning.com/books/c-sharp-in-depth-third-edition)
