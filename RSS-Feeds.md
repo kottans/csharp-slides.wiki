@@ -1,4 +1,6 @@
 * [Habrahabr .NET](http://habrahabr.ru/hub/net/)
+* [Eric Lippert blog](http://ericlippert.com/)
+* [Jon Skeet blog](http://codeblog.jonskeet.uk/)
 * [.NET Web Development And Tools Blog](http://blogs.msdn.com/b/webdev/)
 * [Andrey on .NET](http://andrey.moveax.ru/)
 * [Mark Seemann's blog](http://blog.ploeh.dk/)
