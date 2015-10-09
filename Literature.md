@@ -11,8 +11,14 @@
 
 ### Multithreading 
 
+* [Concurrency in C# Cookbook](http://www.amazon.com/Concurrency-C-Cookbook-Stephen-Cleary/dp/1449367569)
 * [Threading in C# - Joseph Albahari, 2011](http://www.albahari.info/threading/threading.pdf)
 * [Pro Asynchronous Programming with .NET, 2013](https://dl.dropboxusercontent.com/u/10132817/Kottans%20books/Pro_Asynchronous_Programming_with_NET__2013.pdf)
+
+
+### Unit testing 
+
+* [Art of Unit Testing](https://www.manning.com/books/the-art-of-unit-testing-second-edition)
 
 ### Advanced
 * [CLR via C# (Advanced)](http://www.amazon.com/CLR-via-Edition-Developer-Reference/dp/0735667454)
