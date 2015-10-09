@@ -1,5 +1,3 @@
-## Literature
-
 ### Generic
 
 * [Illustrated C# - 2010](https://www.dropbox.com/s/nv9idr5infypbwa/Illustrated%20C%23.pdf?dl=0)   
